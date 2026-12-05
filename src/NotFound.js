@@ -5,7 +5,7 @@ function NotFound(){
     return(
         <div>
             <h1>Erreur404 : Page Non Trouvée</h1>
-            <link to="/">Retour a l'acceuil</link>
+            <Link to="/">Retour a l'acceuil</Link>
         </div>
     )
 }
